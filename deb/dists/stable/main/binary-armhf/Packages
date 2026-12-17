@@ -1,0 +1,55 @@
+Package: rsplayer-plugin-spotify
+Architecture: armhf
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 8516
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-spotify/rsplayer-plugin-spotify_0.1.0_armhf.deb
+Size: 2713832
+MD5sum: 495647f536e624f80674e1cf2f40ad45
+SHA1: 1355e45a46deb336e5458447c1fb27258a01f21f
+SHA256: d8619e67375f0f471ae06390f266a39994f114fe2ae629ed7975087118503578
+SHA512: 82ecc6fe95844902c2d3b42076efc708af21bf43441ab8e76f34316108fc8e1f9ee998d703e468b3ff0b738f30b6a59bec7710169b16a0ab6d531037ed8e72e4
+Description: Spotify Connect receiver for RSPlayer, built on librespot
+ RSPlayer shows up as a speaker in the Spotify apps on the local network. Needs
+ Spotify Premium. Built on librespot, which is not affiliated with Spotify.
+
+Package: rsplayer
+Architecture: armhf
+Version: 5.8.1
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 28390
+Depends: libasound2 (>= 1.2.4-1.1)
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1)
+Filename: pool/main/r/rsplayer/rsplayer_5.8.1_armhf.deb
+Size: 9416652
+MD5sum: f7cd575ec55421eac20d06be6b344ede
+SHA1: 87e186178f8d68b9091ef9e1ec57592d569917df
+SHA256: fbaa879fba2a0bcf3785ce913971536a01d078b7cf3aa9f9fe54a21aa418ba75
+SHA512: 5d92d5349ce48499151ca4a5f29168939795274ec09e301f6b2083aec31dc3f8bc7ccf343af8e62950ad4b71458ce2471f36d56170b79636d050afab71e8a5ae
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
+Package: rsplayer
+Architecture: armhf
+Version: 6.0.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 31783
+Depends: libasound2 (>= 1.2.4-1.1)
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.0.0_armhf.deb
+Size: 10565452
+MD5sum: 0f9b0f33f097f9f23f2939b4c050233d
+SHA1: bc4f6409a19b5e4e04e028ed293338cae704fa09
+SHA256: b05c558b58c9a1b8c944fd65c62c43e228096330308fe2b601dded634cf2fb09
+SHA512: d2ffe8a66e560fede0836620c5d84415d898ba76de3fa3a22a66e041d10ace7ba2835a7d6e81b11032d85f704f63934f35ee445b0c4a69922120a1555f2a97fd
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+

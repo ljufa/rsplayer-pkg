@@ -1,0 +1,89 @@
+Package: rsplayer-desktop
+Architecture: arm64
+Version: 5.8.1
+Priority: optional
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 37103
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: libayatana-appindicator3-1
+Filename: pool/main/r/rsplayer-desktop/rsplayer-desktop_5.8.1_arm64.deb
+Size: 18034596
+MD5sum: 0c4b1a3c3e39b7c1cec81baea6d6eefc
+SHA1: a3bf5c100e3512e0a8441436446367abe19ca03b
+SHA256: b403d4fde06bfa592acdbffaccaf6515659f9262df5f762f1fc2cea3a6bbb4f2
+SHA512: 012b10062f797dc50248b20eec42c7c8937923543188299b89c5775ffcbb85862f9482f0ab4c23127ed6e85b7493b55cf824eb8e10b0f3b0622dd8ac9cca8204
+Description: RSPlayer Desktop
+ (none)
+
+Package: rsplayer-desktop
+Architecture: arm64
+Version: 6.0.0
+Priority: optional
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 37931
+Depends: pkexec | policykit-1, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: libayatana-appindicator3-1
+Filename: pool/main/r/rsplayer-desktop/rsplayer-desktop_6.0.0_arm64.deb
+Size: 18549898
+MD5sum: 7da5069170ad0f13ecdf960cf65c2c7f
+SHA1: 7c42f85d554cbf4a387e970b430abb7fe63d0641
+SHA256: 608232c2607806d0140b158016be4ad3400ae3663f57bf1d10d8e7d793507e83
+SHA512: b0bdac7b79a6b3fc422ae53b7b488f0a53a876262044f47e01f128a2f6b750ff425b93a3b06f2bdcdcbaf0fe532cae1113813d452c30570306c0860ccf1b2b0d
+Description: RSPlayer Desktop
+ (none)
+
+Package: rsplayer-plugin-spotify
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 8799
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-spotify/rsplayer-plugin-spotify_0.1.0_arm64.deb
+Size: 2839412
+MD5sum: 15703d6b5f830d996bc2247339c5479a
+SHA1: 0a8bf5aeaf5fcec7313e7bf57e3efae5bf6542f0
+SHA256: e2b6e4135000826f653771170002ba0ade8b40cc80369cbb547000f79f6470c7
+SHA512: 198044220f499a1489a44d1d79165acb368ac3636b032adea063948ba566da6dee7ad1a3b1499fec731e196abea73127f745e36c73884c08e933ee0232a268d1
+Description: Spotify Connect receiver for RSPlayer, built on librespot
+ RSPlayer shows up as a speaker in the Spotify apps on the local network. Needs
+ Spotify Premium. Built on librespot, which is not affiliated with Spotify.
+
+Package: rsplayer
+Architecture: arm64
+Version: 5.8.1
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 28639
+Depends: libasound2 (>= 1.2.4-1.1)
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1)
+Filename: pool/main/r/rsplayer/rsplayer_5.8.1_arm64.deb
+Size: 9093624
+MD5sum: 3e2ff518127ba4afa803d7265a086cd8
+SHA1: 0e2c8e0af06bdcddaeb8f41e02538c2c0b7b4465
+SHA256: a6aa618468df943ca22c785bba1c95a15879d916c3434602ffb0a5ead29ee052
+SHA512: 4f48487ea170cedc147700858122c8f8f5bb3bcd6543409ca7cfc9c8c8d1627a39fd2c5ac7955619aabb7bf808e9136d6c1c15685512d0417202a53a76ed8b0e
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
+Package: rsplayer
+Architecture: arm64
+Version: 6.0.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 32101
+Depends: libasound2 (>= 1.2.4-1.1)
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.0.0_arm64.deb
+Size: 10361564
+MD5sum: 2af863c66ac557a54c9467bcb73957da
+SHA1: 5a3f4adfb37568a7eb65296659472b37f638c62f
+SHA256: 1e3252a408078e67143700421d031fca7a8586ecca3f93be48978c5ea2bf2d86
+SHA512: f8dabf65462ba4b183cae03d44255a8cc1d49da344efe0067e21651b0a297012eaa2b2b97d0aba1cfe020a44a8b0b6c9949d8cfa7f347c10e8d40d7f6fc9b1dc
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
