@@ -1,0 +1,92 @@
+Package: rsplayer-plugin-airplay
+Architecture: armhf
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 2823
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-airplay/rsplayer-plugin-airplay_0.1.0_armhf.deb
+Size: 1035872
+MD5sum: 4f3c421481f791b1e6988f94e7005586
+SHA1: e235d4d3bd1040a597150ab731b00cf212dc38b0
+SHA256: c8340f2830833268e6bda0afb06ff628fc41ec6ede25dc713fe95b4da40fb9a5
+SHA512: 759e8b0440763a15ad12464268deb8607ffb02d155d41386f7daf8bc2569014973ed9734397e286d1d072d7d4cbfd6306773d837051388acd382be0d062e13e7
+Description: Classic AirPlay receiver for RSPlayer, built on shairplay
+ RSPlayer shows up as a speaker on iPhones, iPads and Macs on the local network
+ (classic AirPlay). Not affiliated with Apple.
+
+Package: rsplayer-plugin-spotify
+Architecture: armhf
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 8516
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-spotify/rsplayer-plugin-spotify_0.1.0_armhf.deb
+Size: 2713832
+MD5sum: 495647f536e624f80674e1cf2f40ad45
+SHA1: 1355e45a46deb336e5458447c1fb27258a01f21f
+SHA256: d8619e67375f0f471ae06390f266a39994f114fe2ae629ed7975087118503578
+SHA512: 82ecc6fe95844902c2d3b42076efc708af21bf43441ab8e76f34316108fc8e1f9ee998d703e468b3ff0b738f30b6a59bec7710169b16a0ab6d531037ed8e72e4
+Description: Spotify Connect receiver for RSPlayer, built on librespot
+ RSPlayer shows up as a speaker in the Spotify apps on the local network. Needs
+ Spotify Premium. Built on librespot, which is not affiliated with Spotify.
+
+Package: rsplayer-plugin-upnp
+Architecture: armhf
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 4487
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-upnp/rsplayer-plugin-upnp_0.1.0_armhf.deb
+Size: 1574616
+MD5sum: 1a1ce48f4fd48a0fde597e817be56a00
+SHA1: 57f833febb151b6a718420a19ae459c44fc2fa56
+SHA256: 67e237dbfd4991b64c361af2052f897c266723ea02d2f792586e02b7a6b115b1
+SHA512: 4f0eaeabf697464cbaf9c59ffe5995965b87812c61c52e5e9dd176f88a2694e15ae7c1d3fe4ebd92013854f1feb9452d3600916aa1159fcea84945a0168c7803
+Description: UPnP/DLNA media renderer for RSPlayer
+ RSPlayer shows up as a UPnP/DLNA media renderer, so control apps on the local
+ network can play to it.
+
+Package: rsplayer
+Architecture: armhf
+Version: 6.0.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 31783
+Depends: libasound2 (>= 1.2.4-1.1)
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.0.0_armhf.deb
+Size: 10565452
+MD5sum: 0f9b0f33f097f9f23f2939b4c050233d
+SHA1: bc4f6409a19b5e4e04e028ed293338cae704fa09
+SHA256: b05c558b58c9a1b8c944fd65c62c43e228096330308fe2b601dded634cf2fb09
+SHA512: d2ffe8a66e560fede0836620c5d84415d898ba76de3fa3a22a66e041d10ace7ba2835a7d6e81b11032d85f704f63934f35ee445b0c4a69922120a1555f2a97fd
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
+Package: rsplayer
+Architecture: armhf
+Version: 6.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 31811
+Depends: libasound2 (>= 1.2.4-1.1), polkitd | policykit-1
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.1.0_armhf.deb
+Size: 10573348
+MD5sum: e3831590413fa71fdf72ae71d34e31f5
+SHA1: 7458f7aab85ec9d30c056c04ddb8c739281bbf6c
+SHA256: 685f0e5fa5bcbd0e4a8a177a77b74ccac96a4679d0cc9296f8314cf9043609ed
+SHA512: 006c3a91517c9a9b31b1a2af02c667cd4a42315f0a6f8b64374a039bdce9cadbb4900f44cb76e1e2fd8704452f381aebc86b6cd87ddb2c0cfb82290a7b5f6649
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+

@@ -1,0 +1,48 @@
+Architectures: amd64 arm64 armhf riscv64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 16:49:48 +0000
+Description: RSPlayer apt repository
+Label: RSPlayer
+Origin: RSPlayer
+Suite: stable
+MD5Sum:
+ da470e3427f49780ef335e25cc96ad84              197 Release
+ bcd1278955b07fe582eb36283e1c0c80             5445 main/binary-amd64/Packages
+ 728fdbed0a0b028cedeb06445671d679             2098 main/binary-amd64/Packages.gz
+ 0eb06e5d9c9ea983921badf1ef733a7d             5444 main/binary-arm64/Packages
+ 034c4c72dfdcc72153c1d82f8b94fcc0             2094 main/binary-arm64/Packages.gz
+ 1545ca0568edf30f86eb0d91bbb19ac5             4013 main/binary-armhf/Packages
+ d4e0cc484552d037ff8498d2c20111a5             1631 main/binary-armhf/Packages.gz
+ 9c5ae7add2b3aed6615d99b1dfabe2c5             1527 main/binary-riscv64/Packages
+ acaa3f74a82d8a9fa9ed3392d4cb34b3              756 main/binary-riscv64/Packages.gz
+SHA1:
+ a41c01d04253ec38ea397ed7fde55a3e0c26cd70              197 Release
+ 5fd3ef9c20d200300e08b09127604a28961c2263             5445 main/binary-amd64/Packages
+ 2414d663919381a8a18c6048edef4749457b6add             2098 main/binary-amd64/Packages.gz
+ 9e70328271d4fb51aa1d1b5bc6fd173d1f3cb6f0             5444 main/binary-arm64/Packages
+ 02ca682bb3a2316ca66c927b65a936ab66f41910             2094 main/binary-arm64/Packages.gz
+ 5a117ebc6636f96a17c914509dd26f06e61c7811             4013 main/binary-armhf/Packages
+ 4490f609550b3a9ff0ecb01db3000150670075a5             1631 main/binary-armhf/Packages.gz
+ 69e5c458abbb4f508626e7816c69d4a683eaec17             1527 main/binary-riscv64/Packages
+ c457a561cfb59c29f2e33f4b7957ed3f639b6bce              756 main/binary-riscv64/Packages.gz
+SHA256:
+ c6cbead1bcaa48357881fa163a6c189c152ae50b451ad88f1b35a1991cb8eeed              197 Release
+ 541a580371c88401b0b2eaea7e5f75ecdc147d9fe5cf93bf1c2f3b1c4100f26f             5445 main/binary-amd64/Packages
+ 66cf750fdc60e25e7d8ba6d9d7ff9f0cc610e92932d510c4e7167b0736c7a1ac             2098 main/binary-amd64/Packages.gz
+ bae77e637639a1fabc36dcb32450f65944b7dbbdff2c37ae3a16bd7cce0e5034             5444 main/binary-arm64/Packages
+ 58acec23e17a82de144c47bbb8e03e135a057558fdf9d339dd754b192e4faf14             2094 main/binary-arm64/Packages.gz
+ d685abeaa1db2b0d5e16a59fbe9de07ecfee19e4bbea1f4ba4c004540ea057d7             4013 main/binary-armhf/Packages
+ ecbaa7d9729b5d95b62680980c5ff2785cbb037df4cd3512b2572eab2178f70e             1631 main/binary-armhf/Packages.gz
+ d83523fc65276125e5e80d25e37c714b2e2467c75e8834839fb7cbef2f4f413a             1527 main/binary-riscv64/Packages
+ 3c8cdfb8d56dcd754f9cd1f1f57a61348fd09b6618507c8c8129c0daf58ca188              756 main/binary-riscv64/Packages.gz
+SHA512:
+ fef3111035a5dca413e4c86df136a6392b8c8fd79b094f1344f73669446e25ef9733e0e2e235988132e2ff89a4ab19a2a6e5e2bef22d6d10d9bf0bb4c095c29a              197 Release
+ 506b42e66b3db254755b7bc0dbb3d42256f21d617717f2ed05f5f3e5dc72d7f99d9965acaa77a44f45ff79fbfa40aef31c78f8ddb6951a54430f07c61e51a867             5445 main/binary-amd64/Packages
+ 4d8498834c1f9d44dbef892e2c25d5fe06acde30323531b84b9d7605bf85007eb32c10411e06e008741b68895e3dde5ac5f8faff8670734322d40d6a8d5f4ec7             2098 main/binary-amd64/Packages.gz
+ 58bd05ebb688c31111e046d6cfc74af04aeb62b11a33bffeae461f45e0623dda112ce041a3a3d1190d6e2522c6bab26be45fd8a22e71d399514ea31b9a72c0c5             5444 main/binary-arm64/Packages
+ aa68d11baab1b623857e6b3f4fac2fb6d05ca700ed9e5ce97638ee5a25a6e3d88ee239367ad53dc99181ca51d7144b6cbed4f8fb37fd5b753520cafd19611331             2094 main/binary-arm64/Packages.gz
+ 1ed95b027e27d03983f194ebaf51a6a0ed6768a6a1ecc1ad56bd1b4a9dc181d09d5897f19428a043d5b84e63cc3201084321cad45470272d6077c857f29cad0f             4013 main/binary-armhf/Packages
+ 6e47c14b222e0c13bb9869880ad58fea3b8a3be41063e4d608896c82df032b2718596d849b9e4a81e3ea40837acd79ae3ba57eedcc6d0de0bc7f00ccea97f0dd             1631 main/binary-armhf/Packages.gz
+ d0136a1cd3735056d1f03754413d95071a30c4885530a940ae828b14a41bb3ac80f2212204c415188166321ecf5d43dd1e370b6cbf5b568867467a37c44cf37c             1527 main/binary-riscv64/Packages
+ 1022299c37e8074966001fb144fdbdcbb85aa442358a6df9b7352236ec2253f9567765a447482a4a7355bd2ef66fa2705b1d3a07a2a265949d0bace263b812ed              756 main/binary-riscv64/Packages.gz

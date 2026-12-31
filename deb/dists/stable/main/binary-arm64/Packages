@@ -1,0 +1,126 @@
+Package: rsplayer-desktop
+Architecture: arm64
+Version: 6.0.0
+Priority: optional
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 37931
+Depends: pkexec | policykit-1, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: libayatana-appindicator3-1
+Filename: pool/main/r/rsplayer-desktop/rsplayer-desktop_6.0.0_arm64.deb
+Size: 18549898
+MD5sum: 7da5069170ad0f13ecdf960cf65c2c7f
+SHA1: 7c42f85d554cbf4a387e970b430abb7fe63d0641
+SHA256: 608232c2607806d0140b158016be4ad3400ae3663f57bf1d10d8e7d793507e83
+SHA512: b0bdac7b79a6b3fc422ae53b7b488f0a53a876262044f47e01f128a2f6b750ff425b93a3b06f2bdcdcbaf0fe532cae1113813d452c30570306c0860ccf1b2b0d
+Description: RSPlayer Desktop
+ (none)
+
+Package: rsplayer-desktop
+Architecture: arm64
+Version: 6.1.0
+Priority: optional
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 38083
+Depends: pkexec | policykit-1, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: libayatana-appindicator3-1
+Filename: pool/main/r/rsplayer-desktop/rsplayer-desktop_6.1.0_arm64.deb
+Size: 18567982
+MD5sum: 8b889f34371c15c3609ae038737a7893
+SHA1: b1ac350db691ef19791bee34d9164aa1c1315d53
+SHA256: d1c75f861046989c284c0661475afd65d33e8a452888eb2a9d55bf84f05397b5
+SHA512: d120bedae4bee4f7a16b28a4e77c019692d06ee0d82b0cc32a85150b9b9514ca5581637e8e0f6be3e27a6559cbafd4085523fae9fcf1d0f977426ff3bc5da7d5
+Description: RSPlayer Desktop
+ (none)
+
+Package: rsplayer-plugin-airplay
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 2706
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-airplay/rsplayer-plugin-airplay_0.1.0_arm64.deb
+Size: 960092
+MD5sum: 5917be5820b9b6e41f218a3e6725ba91
+SHA1: d8440420680295f81c57f902dfa552bbaa619953
+SHA256: b5903b09012f67ac5f82691a8843d728f3780d0a4917e0e22dd44da4bf8e389c
+SHA512: 6d91299b7e23c8498567283e738153bff85a2addfb6db43f6188c15d496d6f6cdea4e67fcda8467f37401e5a004767bd6f0e0bdf415d8caf257ec4b8f1e2fd31
+Description: Classic AirPlay receiver for RSPlayer, built on shairplay
+ RSPlayer shows up as a speaker on iPhones, iPads and Macs on the local network
+ (classic AirPlay). Not affiliated with Apple.
+
+Package: rsplayer-plugin-spotify
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 8799
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-spotify/rsplayer-plugin-spotify_0.1.0_arm64.deb
+Size: 2839412
+MD5sum: 15703d6b5f830d996bc2247339c5479a
+SHA1: 0a8bf5aeaf5fcec7313e7bf57e3efae5bf6542f0
+SHA256: e2b6e4135000826f653771170002ba0ade8b40cc80369cbb547000f79f6470c7
+SHA512: 198044220f499a1489a44d1d79165acb368ac3636b032adea063948ba566da6dee7ad1a3b1499fec731e196abea73127f745e36c73884c08e933ee0232a268d1
+Description: Spotify Connect receiver for RSPlayer, built on librespot
+ RSPlayer shows up as a speaker in the Spotify apps on the local network. Needs
+ Spotify Premium. Built on librespot, which is not affiliated with Spotify.
+
+Package: rsplayer-plugin-upnp
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 4446
+Depends: rsplayer (>= 6.0.0) | rsplayer-desktop (>= 6.0.0)
+Filename: pool/main/r/rsplayer-plugin-upnp/rsplayer-plugin-upnp_0.1.0_arm64.deb
+Size: 1657080
+MD5sum: 6a406b6137db48d7022f664b9760b9a9
+SHA1: b696941b83c491ca909b413dfa8cc9c0f33d0f37
+SHA256: 8e9dbe01fda1e73c3a2943331c729c5553165c792d239a4e598a3e97d71d9682
+SHA512: c2399633ed1bac540de25ecfe017d5f7c40bf9cb976bec081acc07e421aec285be566652f74678b709edc32d134a36c2bccda2527c580632b6ede7d80c1fa6ca
+Description: UPnP/DLNA media renderer for RSPlayer
+ RSPlayer shows up as a UPnP/DLNA media renderer, so control apps on the local
+ network can play to it.
+
+Package: rsplayer
+Architecture: arm64
+Version: 6.0.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 32101
+Depends: libasound2 (>= 1.2.4-1.1)
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.0.0_arm64.deb
+Size: 10361564
+MD5sum: 2af863c66ac557a54c9467bcb73957da
+SHA1: 5a3f4adfb37568a7eb65296659472b37f638c62f
+SHA256: 1e3252a408078e67143700421d031fca7a8586ecca3f93be48978c5ea2bf2d86
+SHA512: f8dabf65462ba4b183cae03d44255a8cc1d49da344efe0067e21651b0a297012eaa2b2b97d0aba1cfe020a44a8b0b6c9949d8cfa7f347c10e8d40d7f6fc9b1dc
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
+Package: rsplayer
+Architecture: arm64
+Version: 6.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 32185
+Depends: libasound2 (>= 1.2.4-1.1), polkitd | policykit-1
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.1.0_arm64.deb
+Size: 10366320
+MD5sum: 9de4d82a1f52ab4799aaa828489f2801
+SHA1: 1b2d3e2cafd55716f2926559cad82169ecc797f7
+SHA256: 65988ed809f9be3ebb439127a77b5b788bf4ca741c3cd942a3ac09e91b46a0df
+SHA512: 7fa63b4bb605a71b0f8f00e60a61456864fd32cfc10deb779934b24ca3c77c79570684c42acd7966bccedbe3a1067f44a50a01155ccfb7d2492c99a22ed420fc
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+

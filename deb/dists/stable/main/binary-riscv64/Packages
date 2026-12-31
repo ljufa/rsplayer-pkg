@@ -1,0 +1,38 @@
+Package: rsplayer
+Architecture: riscv64
+Version: 6.0.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 30759
+Depends: libasound2 (>= 1.2.4-1.1)
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.0.0_riscv64.deb
+Size: 11219260
+MD5sum: 38fe3a22706269971a9fb7e53be1e522
+SHA1: c6192c64bbe71edad5928604f2747816a929899d
+SHA256: 4683735de200065bb3638d5f678f75c11c7078a963f24f412aaf5c9b26a1f818
+SHA512: bea9b038cf161db8faa864c5fd6a522373263a751be84b2abcb734b4af1d7e7ee83f5382e1dbd276df2bc4b4900b9e31bca7f600778396f2ce832829fd1ab926
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
+Package: rsplayer
+Architecture: riscv64
+Version: 6.1.0
+Priority: optional
+Section: Sound
+Maintainer: Dragan Ljubojevic <dragan.ljubojevic@gmail.com>
+Installed-Size: 30787
+Depends: libasound2 (>= 1.2.4-1.1), polkitd | policykit-1
+Recommends: libfreeaptx0
+Suggests: nfs-common (>= 1:1.3.4-6), cifs-utils (>= 2:6.9-1), bluez
+Filename: pool/main/r/rsplayer/rsplayer_6.1.0_riscv64.deb
+Size: 11227180
+MD5sum: f6b3ab1bfb443668f9fd8ea5a6776a6d
+SHA1: 4741b507fdb93c6fc8746bb9827ce39ebb7c9111
+SHA256: 4471a8194188c0f54583dd2fa2ffeef49237c8ac58d172deb4140f1cc9c69bdb
+SHA512: 0a3d58d5fc0002de8bfd0024b3613dec4ebb04c48f34746185ae5af05a572aa6ad53a9939ca256229e9c47f995c4831edb7b3f195b0bb865c1c1bab9f19126ba
+Homepage: https://github.com/ljufa/rsplayer
+Description: RSPlayer - Music Player
+
